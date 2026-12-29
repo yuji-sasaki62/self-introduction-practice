@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介-佐々木雄司</title>
+</head>
+<body>
+
+    <h1>自己紹介</h1>
+
+    <h2>プロフィール</h2>
+    <p>名前:佐々木雄司</p>
+    <p>年齢:39歳</p>
+    <p>出身地:兵庫県</p>
+    <p>趣味:植物,読書</p>
+
+    <h2>好きなもの</h2>
+    <ul>
+        <li>ラーメン</li>
+        <li>かつ丼</li>
+        <li>レモン</li>
+    </ul>
+
+    <h2>今年の目標</h2>
+    <ol>
+        <li>プログラミングで稼ぐ</li>
+        <li>FXで生活費を稼ぐ</li>
+        <li>バンクシアを育てる</li>
+    </ol>
+
+    <h2>リンク</h2>
+    <a href="https://github.com/yuji-sasaki62" target="_blank">私のGithub</a>
+
+    <h2>好きな風景</h2>
+    <img src="C:\Users\yujis\OneDrive\デスクトップ\hello-world\landscape.jpg" alt="好きな風景" width = "400">
+
+    <h2>お問い合わせ</h2>
+    <form action = "/submit" method = "POST">
+        <div>
+            <label for="contact-name">名前</label>
+            <input type="text" id= "contact-name" name="name" required>
+        </div>
+        <div>        
+            <label for="contact-category">お問い合わせ種別</label>
+            <select name="category" id="contact-category">
+                <option value="">-- 選択してください --</option>
+                <option value="general">一般的なお問い合わせ</option>
+                <option value="feedback">ご意見・ご要望</option>
+            </select>
+        </div>
+        <div>
+            <label for="contact-message">お問い合わせ内容</label>
+            <textarea name="message" id="contact-message" rows="5" required></textarea>
+        </div>
+        <div>
+            <button type = "submit" >送信する</button>
+        </div>
+    </form>
+</body>
+</html>
